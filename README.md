@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - Author and maintainer of [Bucket4j](https://github.com/bucket4j/bucket4j)
-- Backend Java developer at Vkontakte, project - VK Video calls.
+- Backend Java developer at Sbertech
 - You can reach me by email jsecoder@mail.ru or telegram https://t.me/Vladimir_Bukhtoyarov
 
 
