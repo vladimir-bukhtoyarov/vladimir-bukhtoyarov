@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - Author and maintainer of [Bucket4j](https://github.com/bucket4j/bucket4j)
-- Backend Java developer at Sbertech
+- Backend Java developer at ООО Единое Видео
 - You can reach me by email jsecoder@mail.ru or telegram https://t.me/Vladimir_Bukhtoyarov
 
 
